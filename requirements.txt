@@ -1,0 +1,6 @@
+streamlit
+tensorflow
+Sastrawi
+numpy
+pandas
+pickle-mixin
